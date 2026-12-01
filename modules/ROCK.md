@@ -37,7 +37,16 @@ t is line trend clockwise from north and p plunge downward. The vector axes are 
 | Projection |
 | Azimuth correction, east positive (deg) |
 
-**Planes table:** Dip direction (deg); Dip (deg).
+**Planes table:** Dip direction (deg); Dip (deg); Source reference (optional).
+
+**Review field orientations...** reads saved fracture-orientation entries from the
+current borehole. Choose dip direction/dip or right-hand-rule strike/dip explicitly.
+Only complete numeric pairs are proposed; ambiguous text stays blank. Select and
+check each measurement before confirming the review. Reviewed values are appended
+to the worksheet with borehole, depth and record references. Existing measurements
+are retained and repeated source records are blocked. The worksheet azimuth
+correction is applied once. Save the calculation case to preserve these references;
+the calculation schedule and PDF include them.
 
 
 ### Outputs and application
@@ -61,6 +70,20 @@ Use separate cases for mixed families.
 
 **Worksheet:** Rock station - planar / wedge-line / flexural toppling screen.
 
+The stereonet marks planar candidates with orange pole rings, flexural-toppling
+candidates with purple pole rings, and primary wedge-line candidates with red
+intersection squares. Plane and pair numbers refer to the calculation schedules.
+For crowded surveys, pair labels are omitted; the complete schedule remains available.
+These markers are geometric screens, not factors of safety or failure probabilities.
+
+**Sensitivity / sectors...** opens a separate review of the current worksheet snapshot.
+Vary face direction to compare sampled face sectors, or vary face dip, friction or
+the lateral limit. Choose the range and 2-101 samples explicitly. Other inputs,
+including formula cells, are frozen at the resolved baseline. Changing the range
+invalidates the previous review. Export its PDF to retain the sample table and full
+baseline calculation. The review does not modify the worksheet or saved cases.
+Curves connect sampled values only; untested intermediate values are not verified.
+
 ### Formulation
 
 ```math
@@ -83,7 +106,7 @@ The inequality describes the planar angular screen, together with the selected l
 | Adopted joint friction angle (deg) |
 | Planar / toppling lateral half-width (deg) |
 
-**Planes table:** Dip direction (deg); Dip (deg).
+**Planes table:** Dip direction (deg); Dip (deg); Source reference (optional).
 
 
 ### Outputs and application
