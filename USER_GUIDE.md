@@ -232,6 +232,11 @@ word. It takes longer and may leave readable words unresolved. Agreement is a
 stability check, not a calibrated confidence or proof of correctness; inspect
 the remaining text against the source too.
 
+Line readers suppress detected ruling and short underlines in their layout-detection
+copy so these strokes do not become extra text rows. Recognition still uses the
+original image pixels. Check the proposed rows against the source, particularly
+where writing is crossed out or lines overlap.
+
 The pale background identifies an editable draft, including words without a
 marker. **Whole-column handwriting** also replaces weak token readings with
 **[illegible]** instead of completing a word or number. This check may leave
